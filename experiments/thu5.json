@@ -1,0 +1,16 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Dán thêm người vào bản sao ảnh thật để tăng recall của person."
+}

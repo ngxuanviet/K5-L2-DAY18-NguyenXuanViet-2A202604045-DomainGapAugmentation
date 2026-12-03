@@ -1,0 +1,12 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giảm synth từ 200 xuống 100 để xem lượng ảnh mô phỏng ảnh hưởng ra sao."
+}
